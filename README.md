@@ -4,8 +4,7 @@ A durable workflow engine for simulated money movements. Every fact about a
 workflow is an event in an append-only log; after a stop, unfinished workflows
 continue from the last confirmed step.
 
-**Status: early skeleton (v0).** It was built with the help of an AI coding
-assistant. All money is simulated.
+**Status: early skeleton (v0).** All money is simulated.
 
 ## Not built yet
 
